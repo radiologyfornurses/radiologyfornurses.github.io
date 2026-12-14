@@ -3,45 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Contrast & MRI Safety Cheat Sheet | Radiology For Nurses</title>
-<meta name="description" content="Free 2-page printable cheat sheet for nurses: contrast and MRI safety. No sign-up.">
+<title>Free Cheat Sheets For Nurses | Radiology For Nurses</title>
+<meta name="description" content="Free printable imaging cheat sheets for nurses: contrast and MRI safety, stroke imaging and more. No sign-up.">
 <link rel="icon" href="logo.png">
 <style>
   :root{--ink:#1f2a44;--blue:#3a6ea5;--paper:#fbf7ef;--line:#d8cfbb;--pink:#c2456f;--hl:#ffe36e}
   *{box-sizing:border-box}
   body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     background-image:radial-gradient(#e3dac6 1px,transparent 1px);background-size:22px 22px}
-  .wrap{max-width:980px;margin:0 auto;padding:28px 20px 48px}
+  .wrap{max-width:1040px;margin:0 auto;padding:28px 20px 48px}
   header{display:flex;align-items:center;gap:12px}
   header img{width:48px;height:48px;border-radius:50%}
   .brand{font-weight:800;letter-spacing:.08em;font-size:15px}
-  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;margin-top:34px}
+  .intro{margin-top:30px;max-width:40em}
   .kicker{color:var(--blue);font-weight:800;letter-spacing:.1em;font-size:13px;text-transform:uppercase}
   h1{font-size:44px;line-height:1.08;margin:8px 0 12px;font-weight:800}
   h1 span{background:linear-gradient(transparent 62%,var(--hl) 62%)}
-  p.lead{font-size:18px;margin:0 0 22px;max-width:30em}
+  p.lead{font-size:18px;margin:0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:32px}
+  .sheet{background:#fffdf8;border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column}
+  .thumbs{position:relative;aspect-ratio:4/3;margin-bottom:18px}
+  .thumbs img{position:absolute;width:50%;border:1px solid var(--line);border-radius:6px;box-shadow:0 10px 24px rgba(31,42,68,.16);background:#fff}
+  .thumbs img.back{right:8%;top:6%;transform:rotate(4deg)}
+  .thumbs img.front{left:8%;top:0;transform:rotate(-2deg)}
+  .tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--blue);text-transform:uppercase}
+  .new{background:var(--pink);color:#fff;border-radius:999px;padding:2px 9px;margin-left:8px;font-size:11px;letter-spacing:.06em}
+  h2{font-size:24px;margin:4px 0 6px;line-height:1.2}
+  .sheet p{margin:0 0 12px;font-size:15.5px}
+  ul.covers{list-style:none;padding:0;margin:0 0 16px;font-size:15px}
+  ul.covers li{padding:4px 0 4px 26px;position:relative}
+  ul.covers li:before{content:"";position:absolute;left:2px;top:9px;width:13px;height:13px;border-radius:4px;border:2px solid var(--blue)}
+  ul.covers li:after{content:"";position:absolute;left:6.5px;top:11px;width:5px;height:8px;border:solid var(--blue);border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .actions{margin-top:auto}
   .btn{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:#fff;text-decoration:none;font-weight:800;
-    font-size:18px;padding:15px 26px;border-radius:12px;box-shadow:0 4px 0 #2a527d}
+    font-size:17px;padding:13px 22px;border-radius:12px;box-shadow:0 4px 0 #2a527d}
   .btn:hover{filter:brightness(1.07)}
   .btn:active{transform:translateY(2px);box-shadow:0 2px 0 #2a527d}
-  .note{font-size:14px;margin-top:12px;opacity:.8}
-  ul.covers{list-style:none;padding:0;margin:22px 0 0}
-  ul.covers li{padding:6px 0 6px 28px;position:relative}
-  ul.covers li:before{content:"";position:absolute;left:2px;top:11px;width:14px;height:14px;border-radius:4px;border:2px solid var(--blue)}
-  ul.covers li:after{content:"";position:absolute;left:7px;top:13px;width:5px;height:8px;border:solid var(--blue);border-width:0 2px 2px 0;transform:rotate(45deg)}
-  .pages{position:relative;height:520px}
-  .pages img{position:absolute;width:72%;border:1px solid var(--line);border-radius:6px;box-shadow:0 12px 30px rgba(31,42,68,.18);background:#fff}
-  .pages img.back{right:0;top:40px;transform:rotate(4deg)}
-  .pages img.front{left:0;top:0;transform:rotate(-2deg)}
-  .yt{margin-top:48px;border:1px solid var(--line);background:#fffdf8;border-radius:14px;padding:20px 22px;display:flex;
+  .note{font-size:14px;margin-top:10px;opacity:.85}
+  .note a{color:var(--blue)}
+  .yt{margin-top:40px;border:1px solid var(--line);background:#fffdf8;border-radius:14px;padding:20px 22px;display:flex;
     justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
   .yt a{color:var(--pink);font-weight:800;text-decoration:none}
   footer{margin-top:22px;font-size:13px;opacity:.75}
-  @media (max-width:760px){
-    .hero{grid-template-columns:1fr}
+  @media (max-width:800px){
+    .grid{grid-template-columns:1fr}
     h1{font-size:34px}
-    .pages{height:430px;order:-1}
-    .pages img{width:66%}
   }
 </style>
 </head>
@@ -49,35 +55,65 @@
 <div class="wrap">
   <header><img src="logo.png" alt="Radiology For Nurses logo"><div class="brand">RADIOLOGY FOR NURSES</div></header>
 
-  <section class="hero">
-    <div>
-      <div class="kicker">Free printable · 2 pages</div>
-      <h1>Contrast &amp; MRI <span>Safety</span> Cheat Sheet</h1>
-      <p class="lead">The checks nurses handle before, during and after imaging, on one front-and-back page you can print or keep on your phone.</p>
-      <a class="btn" id="dl" data-goatcounter-click="download-cheat-sheet" data-goatcounter-title="Download button: Contrast & MRI cheat sheet" href="RFN-Contrast-MRI-Safety-Cheat-Sheet.pdf" download="RFN Contrast and MRI Safety Cheat Sheet.pdf">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-        Download The Free PDF
-      </a>
-      <div class="note">No sign-up, no email. Just the PDF. <a data-goatcounter-click="open-cheat-sheet" data-goatcounter-title="Open in browser: Contrast & MRI cheat sheet" href="RFN-Contrast-MRI-Safety-Cheat-Sheet.pdf" target="_blank" rel="noopener" style="color:#3a6ea5">Or open it in your browser.</a></div>
+  <section class="intro">
+    <div class="kicker">Free printables · No sign-up</div>
+    <h1>Free <span>Cheat Sheets</span> For Nurses</h1>
+    <p class="lead">Imaging checklists you can print or keep on your phone. Each one is checked against published sources, and new sheets are added regularly.</p>
+  </section>
+
+  <section class="grid">
+    <article class="sheet">
+      <div class="thumbs">
+        <img class="back" src="stroke-p-2.jpg" alt="Page 2 of the Stroke Imaging Checklist">
+        <img class="front" src="stroke-p-1.jpg" alt="Page 1 of the Stroke Imaging Checklist">
+      </div>
+      <div><span class="tag">2 pages</span><span class="new">NEW</span></div>
+      <h2>Stroke Imaging Checklist</h2>
+      <p>What nurses do from the stroke alert to the scanner and back.</p>
+      <ul class="covers">
+        <li>Before the scanner: last known well, glucose, IV, nothing by mouth</li>
+        <li>What each scan answers: CT, CTA, perfusion or MRI</li>
+        <li>Transport, the scan and after: monitoring and hand-off</li>
+      </ul>
+      <div class="actions">
+        <a class="btn" data-goatcounter-click="download-stroke-checklist" data-goatcounter-title="Download button: Stroke Imaging Checklist" href="RFN-Stroke-Imaging-Checklist.pdf" download="RFN Stroke Imaging Checklist.pdf">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+          Download The Free PDF
+        </a>
+        <div class="note"><a data-goatcounter-click="open-stroke-checklist" data-goatcounter-title="Open in browser: Stroke Imaging Checklist" href="RFN-Stroke-Imaging-Checklist.pdf" target="_blank" rel="noopener">Or open it in your browser.</a></div>
+      </div>
+    </article>
+
+    <article class="sheet">
+      <div class="thumbs">
+        <img class="back" src="p-2.jpg" alt="Page 2 of the Contrast and MRI Safety Cheat Sheet">
+        <img class="front" src="p-1.jpg" alt="Page 1 of the Contrast and MRI Safety Cheat Sheet">
+      </div>
+      <div><span class="tag">2 pages</span></div>
+      <h2>Contrast &amp; MRI Safety Cheat Sheet</h2>
+      <p>The checks nurses handle before, during and after imaging.</p>
       <ul class="covers">
         <li>Before CT contrast: the checklist</li>
-        <li>Contrast reactions and extravasation: what you see, what it means, first steps</li>
+        <li>Contrast reactions and extravasation: what you see, first steps</li>
         <li>MRI safety: zones, labels, screening</li>
         <li>Radiation safety basics, with sources</li>
       </ul>
-    </div>
-    <div class="pages">
-      <img class="back" src="p-2.jpg" alt="Page 2 of the cheat sheet">
-      <img class="front" src="p-1.jpg" alt="Page 1 of the cheat sheet">
-    </div>
+      <div class="actions">
+        <a class="btn" id="dl" data-goatcounter-click="download-cheat-sheet" data-goatcounter-title="Download button: Contrast & MRI cheat sheet" href="RFN-Contrast-MRI-Safety-Cheat-Sheet.pdf" download="RFN Contrast and MRI Safety Cheat Sheet.pdf">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+          Download The Free PDF
+        </a>
+        <div class="note"><a data-goatcounter-click="open-cheat-sheet" data-goatcounter-title="Open in browser: Contrast & MRI cheat sheet" href="RFN-Contrast-MRI-Safety-Cheat-Sheet.pdf" target="_blank" rel="noopener">Or open it in your browser.</a></div>
+      </div>
+    </article>
   </section>
 
   <div class="yt">
-    <div><strong>Learn it in a few minutes a day.</strong> Short imaging lessons for nurses, every day on YouTube.</div>
+    <div><strong>Learn it in a few minutes.</strong> Short imaging lessons for nurses on YouTube, added regularly.</div>
     <a href="https://www.youtube.com/@RadiologyForNurses?sub_confirmation=1" target="_blank" rel="noopener">Subscribe to Radiology For Nurses →</a>
   </div>
 
-  <footer>General education, not medical advice. Your facility's policy, your orders and your radiology team always come first. Checked against published sources, December 2026; sources are listed on page 2.</footer>
+  <footer>General education, not medical advice. Your facility's policy, your orders and your radiology team always come first. Each sheet is checked against published sources (December 2026); sources are listed inside each PDF.</footer>
 </div>
 <script data-goatcounter="https://radiologfornurses.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
